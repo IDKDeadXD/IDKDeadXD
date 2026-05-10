@@ -9,7 +9,6 @@ I build tools, dashboards, bots, Minecraft systems, websites, and random project
 
 [![GitHub followers](https://img.shields.io/github/followers/IDKDeadXD?style=for-the-badge&logo=github&color=7c3aed&labelColor=111111)](https://github.com/IDKDeadXD)
 [![Profile Views](https://komarev.com/ghpvc/?username=IDKDeadXD&style=for-the-badge&color=7c3aed&label=PROFILE+VIEWS)](https://github.com/IDKDeadXD)
-[![GitHub Stars](https://img.shields.io/github/stars/IDKDeadXD?style=for-the-badge&logo=github&color=7c3aed&labelColor=111111)](https://github.com/IDKDeadXD?tab=repositories)
 
 </div>
 
@@ -131,13 +130,17 @@ Random Experiments     ███████████████████
 
 ---
 
-## GitHub Stats
+## Project Areas
 
 <div align="center">
 
-![Dead's GitHub Stats](https://github-readme-stats.vercel.app/api?username=IDKDeadXD&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=7c3aed&icon_color=7c3aed)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=IDKDeadXD&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=7c3aed)
+| Area | What I Build |
+| --- | --- |
+| Minecraft | Bedrock add-ons, tools, configs, docs, glyph systems, server utilities |
+| Discord | Bots, dashboards, admin panels, status systems, automation |
+| Web | Frontend sites, backend APIs, project pages, studio websites |
+| Tools | Obfuscators, launchers, uptime pages, dev utilities, workflow helpers |
+| Games | Roblox utilities, Minecraft systems, custom server/community features |
 
 </div>
 
