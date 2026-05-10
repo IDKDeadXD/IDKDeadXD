@@ -31,7 +31,7 @@ I like making things that look clean, work fast, and actually solve a real probl
 
 ---
 
-## Tech Stack
+## Tech Stack & Tools
 
 <div align="center">
 
@@ -40,20 +40,63 @@ I like making things that look clean, work fast, and actually solve a real probl
 ![JavaScript](https://img.shields.io/badge/JavaScript-111111?style=for-the-badge&logo=javascript)
 ![TypeScript](https://img.shields.io/badge/TypeScript-111111?style=for-the-badge&logo=typescript)
 ![Node.js](https://img.shields.io/badge/Node.js-111111?style=for-the-badge&logo=nodedotjs)
-![HTML5](https://img.shields.io/badge/HTML5-111111?style=for-the-badge&logo=html5)
-![CSS3](https://img.shields.io/badge/CSS3-111111?style=for-the-badge&logo=css3)
 ![Java](https://img.shields.io/badge/Java-111111?style=for-the-badge&logo=openjdk)
 ![C%23](https://img.shields.io/badge/C%23-111111?style=for-the-badge&logo=csharp)
 ![Lua](https://img.shields.io/badge/Lua-111111?style=for-the-badge&logo=lua)
+![HTML5](https://img.shields.io/badge/HTML5-111111?style=for-the-badge&logo=html5)
+![CSS3](https://img.shields.io/badge/CSS3-111111?style=for-the-badge&logo=css3)
 
-### Tools & Frameworks
+### Frontend
 
 ![React](https://img.shields.io/badge/React-111111?style=for-the-badge&logo=react)
-![Discord.js](https://img.shields.io/badge/Discord.js-111111?style=for-the-badge&logo=discord)
+![Vite](https://img.shields.io/badge/Vite-111111?style=for-the-badge&logo=vite)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-111111?style=for-the-badge&logo=tailwindcss)
+![Responsive UI](https://img.shields.io/badge/Responsive_UI-111111?style=for-the-badge)
+![Dashboards](https://img.shields.io/badge/Dashboards-111111?style=for-the-badge)
+
+### Backend & APIs
+
 ![Express](https://img.shields.io/badge/Express-111111?style=for-the-badge&logo=express)
+![REST APIs](https://img.shields.io/badge/REST_APIs-111111?style=for-the-badge)
+![Discord.js](https://img.shields.io/badge/Discord.js-111111?style=for-the-badge&logo=discord)
+![JWT Auth](https://img.shields.io/badge/JWT_Auth-111111?style=for-the-badge&logo=jsonwebtokens)
+![RCON](https://img.shields.io/badge/Minecraft_RCON-111111?style=for-the-badge)
+
+### Databases & Storage
+
+![SQL](https://img.shields.io/badge/SQL-111111?style=for-the-badge)
+![SQLite](https://img.shields.io/badge/SQLite-111111?style=for-the-badge&logo=sqlite)
+![MySQL](https://img.shields.io/badge/MySQL-111111?style=for-the-badge&logo=mysql)
+![JSON](https://img.shields.io/badge/JSON-111111?style=for-the-badge&logo=json)
+![Minecraft Dynamic Properties](https://img.shields.io/badge/Minecraft_Dynamic_Properties-111111?style=for-the-badge)
+
+### Hosting, Servers & Deployment
+
+![Nginx](https://img.shields.io/badge/Nginx-111111?style=for-the-badge&logo=nginx)
+![Vercel](https://img.shields.io/badge/Vercel-111111?style=for-the-badge&logo=vercel)
+![GitHub Pages](https://img.shields.io/badge/GitHub_Pages-111111?style=for-the-badge&logo=githubpages)
+![Linux VPS](https://img.shields.io/badge/Linux_VPS-111111?style=for-the-badge&logo=linux)
+![PM2](https://img.shields.io/badge/PM2-111111?style=for-the-badge&logo=pm2)
+![.env Configs](https://img.shields.io/badge/.env_Configs-111111?style=for-the-badge)
+
+### Minecraft & Game Development
+
+![Minecraft Bedrock](https://img.shields.io/badge/Minecraft_Bedrock-111111?style=for-the-badge)
+![Bedrock Scripting API](https://img.shields.io/badge/Bedrock_Scripting_API-111111?style=for-the-badge)
+![Minecraft Java](https://img.shields.io/badge/Minecraft_Java-111111?style=for-the-badge)
+![NeoForge](https://img.shields.io/badge/NeoForge-111111?style=for-the-badge)
+![MCreator](https://img.shields.io/badge/MCreator-111111?style=for-the-badge)
+![Blockbench](https://img.shields.io/badge/Blockbench-111111?style=for-the-badge)
+![Roblox](https://img.shields.io/badge/Roblox-111111?style=for-the-badge&logo=roblox)
+
+### Development Tools
+
 ![GitHub](https://img.shields.io/badge/GitHub-111111?style=for-the-badge&logo=github)
+![Git](https://img.shields.io/badge/Git-111111?style=for-the-badge&logo=git)
 ![VS Code](https://img.shields.io/badge/VS_Code-111111?style=for-the-badge&logo=visualstudiocode)
 ![Visual Studio](https://img.shields.io/badge/Visual_Studio-111111?style=for-the-badge&logo=visualstudio)
+![npm](https://img.shields.io/badge/npm-111111?style=for-the-badge&logo=npm)
+![Postman](https://img.shields.io/badge/Postman-111111?style=for-the-badge&logo=postman)
 
 </div>
 
